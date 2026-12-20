@@ -1,4 +1,4 @@
-# First chat completion in Python
+# AI chat in Python with the OpenAI API
 
 A minimal Python example loads credentials from the environment and sends structured messages to GPT.
 
